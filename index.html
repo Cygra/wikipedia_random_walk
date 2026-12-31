@@ -1,98 +1,98 @@
-<!DOCTYPE html>
-<html lang="zh-CN" style="height: 100%">
-  <head>
-    <meta charset="utf-8" />
-  </head>
-  <body style="height: 100%; margin: 0">
-    <div id="container" style="height: 100%"></div>
-
-    <script
-      type="text/javascript"
-      src="https://fastly.jsdelivr.net/npm/jquery"
-    ></script>
-    <script
-      type="text/javascript"
-      src="https://fastly.jsdelivr.net/npm/echarts@5.3.2/dist/echarts.min.js"
-    ></script>
-
-    <script type="text/javascript">
-      var dom = document.getElementById("container");
-      var myChart = echarts.init(dom, null, {
-        renderer: "canvas",
-        useDirtyRect: false,
-      });
-      var app = {};
-      var ROOT_PATH =
-        "https://fastly.jsdelivr.net/gh/apache/echarts-website@asf-site/examples";
-      var option;
-
-      myChart.showLoading();
-      $.get(
-        "https://raw.githubusercontent.com/cygra/wikipedia_random_walk/master/tree.json",
-        function (data) {
-          data = JSON.parse(data);
-          myChart.hideLoading();
-          option = {
-            tooltip: {
-              trigger: "item",
-              triggerOn: "mousemove",
-            },
-            series: [
-              {
-                type: "tree",
-                data: [data],
-                top: "10%",
-                left: "10%",
-                bottom: "10%",
-                right: "10%",
-                symbolSize: 7,
-                orient: "vertical",
-                emphasis: {
-                  focus: "descendant",
-                },
-                label: {
-                  position: "top",
-                  rotate: -50,
-                  verticalAlign: "middle",
-                  align: "right",
-                  fontSize: 9,
-                },
-                leaves: {
-                  label: {
-                    position: "bottom",
-                    verticalAlign: "middle",
-                    align: "left",
-                  },
-                },
-                animationDuration: 550,
-                animationDurationUpdate: 750,
-                initialTreeDepth: -1,
-                expandAndCollapse: false,
-              },
-            ],
-          };
-          myChart.setOption(option);
-          myChart.on("click", "series.tree", (e) => {
-            if (e.event.target.culling) {
-              return;
-            }
-            if (
-              e.name ===
-              `Latin, Communication Language, Classical_language, Latin_language`
-            ) {
-              window.open(`https://en.wikipedia.org/wiki/Latin`);
-            } else {
-              window.open(`https://en.wikipedia.org/wiki/${e.name}`);
-            }
-          });
-        }
-      );
-
-      if (option && typeof option === "object") {
-        myChart.setOption(option);
-      }
-
-      window.addEventListener("resize", myChart.resize);
-    </script>
-  </body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First Link — A Wikipedia walk</title>
+  <meta name="description" content="Does following the first link on Wikipedia always lead to Philosophy? Trace real paths through English Wikipedia and explore the loops along the way.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6m0-10v.3"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="fit" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 3.5-1.4 5-3.3m4-5C15.5 7.5 17 6 19 6h2m-3-3 3 3-3 3"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8 0V5" stroke-width="4"/></symbol>
+    <symbol id="return" viewBox="0 0 24 24"><path d="M7 18h8a5 5 0 0 0 0-10H4m4-4L4 8l4 4"/></symbol>
+  </svg>
+  <header class="mast">
+    <a class="brand" href="./"><img src="./mark.svg" width="33" height="32" alt="">First Link</a>
+    <nav>
+      <button id="about"><svg><use href="#info"/></svg>How it works</button>
+      <a href="https://github.com/Cygra/wikipedia_random_walk" target="_blank" rel="noopener">GitHub<svg><use href="#out"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <h1>Do all paths lead to <em>Philosophy?</em></h1>
+        <p>Start on English Wikipedia. Follow the first link in the text. Repeat.</p>
+      </div>
+      <dl id="stats" hidden>
+        <div><dt>Random starts</dt><dd id="sample"></dd></div>
+        <div><dt>Hit Philosophy</dt><dd id="philosophy"></dd></div>
+        <div><dt>Hit Latin</dt><dd id="latin"></dd></div>
+      </dl>
+    </section>
+    <div id="message" role="status">Loading the walks…</div>
+    <noscript>This interactive map needs JavaScript. <a href="walks.json">Read the snapshot</a></noscript>
+    <section id="explorer" hidden>
+      <div id="map">
+        <svg id="network" role="img" aria-label="Map of first links between Wikipedia articles"></svg>
+        <div class="legend">
+          <span><i class="key route"></i>Selected path</span>
+          <span><i class="key"></i>Other paths</span>
+          <span><i class="key loop"></i>Loop</span>
+        </div>
+        <div class="zoom">
+          <button id="zoomIn" title="Zoom in" aria-label="Zoom in"><svg><use href="#plus"/></svg></button>
+          <button id="zoomOut" title="Zoom out" aria-label="Zoom out"><svg><use href="#minus"/></svg></button>
+          <button id="reset" title="Fit map" aria-label="Fit map"><svg><use href="#fit"/></svg></button>
+        </div>
+        <div id="tooltip" hidden></div>
+        <span id="mapHint">Drag to pan · Select a dot to start there</span>
+      </div>
+      <aside>
+        <div class="controls">
+          <div class="pick-label"><label class="kicker" for="start">Starting article</label><span id="source"></span></div>
+          <div class="picker">
+            <div class="field">
+              <select id="start"></select>
+              <svg><use href="#down"/></svg>
+            </div>
+            <button id="random" title="Random walk" aria-label="Choose a random walk"><svg><use href="#shuffle"/></svg></button>
+          </div>
+          <div class="playback">
+            <button id="toggle"><svg><use href="#play"/></svg><span>Play walk</span></button>
+            <span id="distance"></span>
+          </div>
+        </div>
+        <ol id="steps" aria-label="Article sequence"></ol>
+        <div id="result" role="status"><div id="hits"></div><div id="outcome"></div></div>
+      </aside>
+    </section>
+    <footer id="caption" hidden>
+      <span id="totals"></span>
+      <span>English Wikipedia · <time id="date"></time> · <a href="./walks.json" download>Download data <svg><use href="#out"/></svg></a></span>
+    </footer>
+  </main>
+  <dialog id="rules" aria-labelledby="how">
+    <form method="dialog"><button aria-label="Close"><svg><use href="#close"/></svg></button></form>
+    <h2 id="how">How it works</h2>
+    <p>Pick a starting article or click a dot on the map. The blue line follows the first eligible link in each article’s paragraphs. Larger dots are visited by more walks. Select any title in the list to read the saved revision on Wikipedia.</p>
+    <p>We skip links in parentheses, italics, tables and notes, along with red links, self-links and links outside the encyclopedia. Redirects count as one click to the destination.</p>
+    <h3>Why Philosophy?</h3>
+    <p>A <a href="https://opensym.org/os2016resources/proceedings-files/p502-lamprecht.pdf#page=6" target="_blank" rel="noopener">2016 study</a> found that 97% of English Wikipedia articles led into a loop containing Philosophy. Editing one link can change where thousands of paths lead. Latin is a second destination we track because it appeared in an earlier version of this experiment.</p>
+    <p id="explain"></p>
+    <p>We keep going after either article until a page repeats, no link qualifies or we reach 100 clicks. The orange dots show the loops. <a href="https://github.com/Cygra/wikipedia_random_walk#readme" target="_blank" rel="noopener">Read the method and sources</a>.</p>
+  </dialog>
+</body>
 </html>

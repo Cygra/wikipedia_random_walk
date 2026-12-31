@@ -1,10 +1,10 @@
 {
   "name": "wikipedia_random_walk",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Follow the first link through English Wikipedia and map the paths to Philosophy, Latin and other loops.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test",
+    "crawl": "node crawler.js"
   },
   "repository": {
     "type": "git",
@@ -16,8 +16,12 @@
   "bugs": {
     "url": "https://github.com/Cygra/wikipedia_random_walk/issues"
   },
-  "homepage": "https://github.com/Cygra/wikipedia_random_walk#readme",
+  "homepage": "https://cygra.github.io/wikipedia_random_walk/",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "type": "module",
   "dependencies": {
-    "puppeteer": "^14.1.1"
+    "parse5": "8.1.1"
   }
 }

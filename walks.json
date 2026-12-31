@@ -1,0 +1,2701 @@
+{
+  "version": 1,
+  "maxClicks": 100,
+  "startedAt": "2026-12-31T15:01:13.661Z",
+  "starts": [
+    {
+      "title": "Train",
+      "source": "example"
+    },
+    {
+      "title": "Latin",
+      "source": "example"
+    },
+    {
+      "title": "Jazz",
+      "source": "example"
+    },
+    {
+      "title": "Tokyo",
+      "source": "example"
+    },
+    {
+      "title": "Banana",
+      "source": "example"
+    },
+    {
+      "title": "Earth",
+      "source": "example"
+    },
+    {
+      "title": "Asmadin Bari",
+      "source": "random"
+    },
+    {
+      "title": "Riding on Air",
+      "source": "random"
+    },
+    {
+      "title": "Wild Weißeritz",
+      "source": "random"
+    },
+    {
+      "title": "Charles S. Witkowski",
+      "source": "random"
+    },
+    {
+      "title": "Prostitution in Saudi Arabia",
+      "source": "random"
+    },
+    {
+      "title": "Mindelo (Vila do Conde)",
+      "source": "random"
+    },
+    {
+      "title": "Latin literature",
+      "source": "example"
+    },
+    {
+      "title": "Moon",
+      "source": "example"
+    },
+    {
+      "title": "Chess",
+      "source": "example"
+    },
+    {
+      "title": "Coffee",
+      "source": "example"
+    },
+    {
+      "title": "Matthew the Scot",
+      "source": "random"
+    },
+    {
+      "title": "Óscar Herrera",
+      "source": "random"
+    },
+    {
+      "title": "Love Ain't Here Anymore",
+      "source": "random"
+    },
+    {
+      "title": "Ananda College",
+      "source": "random"
+    },
+    {
+      "title": "Minami-Alps Akaishi Onsen Shirakaba-so",
+      "source": "random"
+    },
+    {
+      "title": "Pir Baba Ali",
+      "source": "random"
+    },
+    {
+      "title": "Master of the Burgundian Prelates",
+      "source": "random"
+    },
+    {
+      "title": "Pseudorhaphitoma pyramis",
+      "source": "random"
+    },
+    {
+      "title": "Soe Moe Thu",
+      "source": "random"
+    },
+    {
+      "title": "Mahaprasthaner Pathey",
+      "source": "random"
+    },
+    {
+      "title": "Victorian Railways Long W type carriage",
+      "source": "random"
+    },
+    {
+      "title": "Clayton Valli",
+      "source": "random"
+    },
+    {
+      "title": "Hafsatu Kamara",
+      "source": "random"
+    },
+    {
+      "title": "Waldemar Theodore Schaller",
+      "source": "random"
+    },
+    {
+      "title": "Warmonger (novel)",
+      "source": "random"
+    },
+    {
+      "title": "Yasiin Bey discography",
+      "source": "random"
+    },
+    {
+      "title": "She's Funny That Way",
+      "source": "random"
+    },
+    {
+      "title": "Condor Tecnologias Não-Letais",
+      "source": "random"
+    },
+    {
+      "title": "Ali Frioui",
+      "source": "random"
+    },
+    {
+      "title": "Vinit Dhulap",
+      "source": "random"
+    },
+    {
+      "title": "Hysminai",
+      "source": "random"
+    },
+    {
+      "title": "Quercus pinnativenulosa",
+      "source": "random"
+    },
+    {
+      "title": "Bill Reineke",
+      "source": "random"
+    },
+    {
+      "title": "Belle Air Plantation",
+      "source": "random"
+    },
+    {
+      "title": "Ruthann Knudson",
+      "source": "random"
+    },
+    {
+      "title": "One Bright Day (play)",
+      "source": "random"
+    },
+    {
+      "title": "Japanese destroyer Isokaze",
+      "source": "random"
+    },
+    {
+      "title": "Al-Shabab",
+      "source": "random"
+    },
+    {
+      "title": "Port Chester Clippers",
+      "source": "random"
+    },
+    {
+      "title": "Mansfield Speedway",
+      "source": "random"
+    },
+    {
+      "title": "Alijah Martin",
+      "source": "random"
+    },
+    {
+      "title": "Freddie Hogg",
+      "source": "random"
+    },
+    {
+      "title": "Naadu",
+      "source": "random"
+    },
+    {
+      "title": "Little Cedar River",
+      "source": "random"
+    },
+    {
+      "title": "List of accolades received by Lady Bird (film)",
+      "source": "random"
+    },
+    {
+      "title": "130th Division",
+      "source": "random"
+    },
+    {
+      "title": "Catholic University of Korea",
+      "source": "random"
+    },
+    {
+      "title": "Mikhail Kukushkin",
+      "source": "random"
+    },
+    {
+      "title": "Final Exit",
+      "source": "random"
+    },
+    {
+      "title": "Lythrum intermedium",
+      "source": "random"
+    },
+    {
+      "title": "San Antonio Texans",
+      "source": "random"
+    },
+    {
+      "title": "Have You Forgotten?",
+      "source": "random"
+    },
+    {
+      "title": "Donna Faragher",
+      "source": "random"
+    },
+    {
+      "title": "Dorcadion arietinum",
+      "source": "random"
+    },
+    {
+      "title": "848 Naval Air Squadron",
+      "source": "random"
+    },
+    {
+      "title": "Sha Tau Kok Public Pier",
+      "source": "random"
+    },
+    {
+      "title": "Wagner's mustached bat",
+      "source": "random"
+    },
+    {
+      "title": "Sata, Kagoshima",
+      "source": "random"
+    },
+    {
+      "title": "List of Derry City F.C. seasons",
+      "source": "random"
+    },
+    {
+      "title": "Syrian revolution",
+      "source": "random"
+    },
+    {
+      "title": "Esencia",
+      "source": "random"
+    },
+    {
+      "title": "Souris, North Dakota",
+      "source": "random"
+    },
+    {
+      "title": "Arthur Tansley",
+      "source": "random"
+    },
+    {
+      "title": "Destination Victoria Station",
+      "source": "random"
+    },
+    {
+      "title": "More Vegas Games",
+      "source": "random"
+    },
+    {
+      "title": "USC School of Dramatic Arts",
+      "source": "random"
+    },
+    {
+      "title": "Doncaster Archives",
+      "source": "random"
+    },
+    {
+      "title": "Out of the Shadow (1961 film)",
+      "source": "random"
+    },
+    {
+      "title": "National Register of Historic Places listings in Darke County, Ohio",
+      "source": "random"
+    },
+    {
+      "title": "Aizoon secundum",
+      "source": "random"
+    },
+    {
+      "title": "Nana Janelidze",
+      "source": "random"
+    },
+    {
+      "title": "Arkalgud",
+      "source": "random"
+    },
+    {
+      "title": "Elías Moreira",
+      "source": "random"
+    },
+    {
+      "title": "Anita Nair",
+      "source": "random"
+    },
+    {
+      "title": "Belidzhi (selo)",
+      "source": "random"
+    },
+    {
+      "title": "The Rape of Europa (book)",
+      "source": "random"
+    },
+    {
+      "title": "1956 in Pakistan",
+      "source": "random"
+    },
+    {
+      "title": "Lunenburg Historic District",
+      "source": "random"
+    },
+    {
+      "title": "NGC 397",
+      "source": "random"
+    },
+    {
+      "title": "Grahway, New South Wales",
+      "source": "random"
+    },
+    {
+      "title": "Podalia annulipes",
+      "source": "random"
+    },
+    {
+      "title": "Szadzko",
+      "source": "random"
+    },
+    {
+      "title": "Novoselivka Persha",
+      "source": "random"
+    },
+    {
+      "title": "Maddale",
+      "source": "random"
+    },
+    {
+      "title": "Moonshines",
+      "source": "random"
+    },
+    {
+      "title": "Frédérique Bernier",
+      "source": "random"
+    },
+    {
+      "title": "Ivona",
+      "source": "random"
+    },
+    {
+      "title": "El-Sayed Mohamed",
+      "source": "random"
+    },
+    {
+      "title": "Payphone (song)",
+      "source": "random"
+    },
+    {
+      "title": "Roman Šimíček",
+      "source": "random"
+    },
+    {
+      "title": "Mantronix (video game)",
+      "source": "random"
+    },
+    {
+      "title": "Lane Mestepey",
+      "source": "random"
+    },
+    {
+      "title": "Plainville, Kansas",
+      "source": "random"
+    },
+    {
+      "title": "Manchester Minotaurs",
+      "source": "random"
+    },
+    {
+      "title": "Rate of return on a portfolio",
+      "source": "random"
+    },
+    {
+      "title": "Baýramaly District",
+      "source": "random"
+    },
+    {
+      "title": "James Cook University",
+      "source": "random"
+    },
+    {
+      "title": "2022–23 Pordenone Calcio season",
+      "source": "random"
+    },
+    {
+      "title": "Georg Graf von Rittberg",
+      "source": "random"
+    },
+    {
+      "title": "Climate of Kolkata",
+      "source": "random"
+    },
+    {
+      "title": "Southport Hospital",
+      "source": "random"
+    },
+    {
+      "title": "Phacelia purshii",
+      "source": "random"
+    },
+    {
+      "title": "Hartvig Nissen School",
+      "source": "random"
+    },
+    {
+      "title": "Hilla Nachshon",
+      "source": "random"
+    }
+  ],
+  "aliases": {
+    "Empirical science": "Empiricism",
+    "Works of art": "Work of art",
+    "Basic sciences": "Basic research",
+    "Scientific research": "Scientific method",
+    "Vila do Conde Municipality": "Vila do Conde",
+    "Norte Region, Portugal": "North Region, Portugal",
+    "Southwestern Europe": "Regions of Europe",
+    "Coffee brew": "Coffee preparation",
+    "Chancellor of Scotland": "Lord Chancellor of Scotland",
+    "Vocal group": "Musical ensemble",
+    "Instrumental music": "Instrumental",
+    "Shizuoka City": "Shizuoka (city)",
+    "Panjeh Ali Rural District": "Panjeh Ali-ye Shomali Rural District",
+    "Ecological communities": "Community (ecology)",
+    "Passenger car (rail)": "Passenger railroad car",
+    "Legal entity": "Legal person",
+    "Corporate": "Corporation",
+    "Subgenre": "Genre",
+    "Neil Moret": "Charles N. Daniels (music)",
+    "ASCAP": "American Society of Composers, Authors and Publishers",
+    "Royalties": "Royalty payment",
+    "License agreement": "License",
+    "War industry": "Arms industry",
+    "Intergovernmental organization": "International organization",
+    "Ohio State Senate": "Ohio Senate",
+    "Collective decision making": "Group decision-making",
+    "Old-time radio": "Golden Age of Radio",
+    "Multicellular": "Multicellular organism",
+    "Automobile": "Car",
+    "Dravidian language": "Dravidian languages",
+    "Common usage": "Usage (language)",
+    "Suicide attacks": "Suicide attack",
+    "Chemical substance": "Substance (chemistry)",
+    "Chiroptera": "Bat",
+    "Derry City Football Club": "Derry City F.C.",
+    "Los Angeles, California": "Los Angeles",
+    "Georgian people": "Georgians",
+    "Peoples of the Caucasus": "Ethnic groups in the Caucasus",
+    "Geographical region": "Region",
+    "Panchayat town": "Nagar panchayat",
+    "Types of inhabited localities in Russia": "Classification of inhabited localities in Russia",
+    "Historic district (United States)": "Historic districts in the United States",
+    "Rural locality": "Rural area",
+    "Class (biology)": "Class (taxonomy)",
+    "States and territories of India": "States and union territories of India",
+    "Czech people": "Czechs",
+    "Slavic peoples": "Slavs",
+    "U.S. county": "County (United States)",
+    "Ice skates": "Ice skate"
+  },
+  "pages": {
+    "Train": {
+      "revision": 1389730165,
+      "next": "Vehicle"
+    },
+    "Vehicle": {
+      "revision": 1387964259,
+      "next": "Transport"
+    },
+    "Transport": {
+      "revision": 1393928390,
+      "next": "Motion"
+    },
+    "Motion": {
+      "revision": 1385968621,
+      "next": "Physics"
+    },
+    "Physics": {
+      "revision": 1393796327,
+      "next": "Science"
+    },
+    "Science": {
+      "revision": 1394216025,
+      "next": "Knowledge"
+    },
+    "Knowledge": {
+      "revision": 1390787587,
+      "next": "Fact"
+    },
+    "Fact": {
+      "revision": 1393435067,
+      "next": "Truth"
+    },
+    "Truth": {
+      "revision": 1394005763,
+      "next": "Reality"
+    },
+    "Reality": {
+      "revision": 1393435038,
+      "next": "Existence"
+    },
+    "Existence": {
+      "revision": 1394063965,
+      "next": "Reality"
+    },
+    "Latin": {
+      "revision": 1393436545,
+      "next": "Classical language"
+    },
+    "Classical language": {
+      "revision": 1393264749,
+      "next": "Language"
+    },
+    "Language": {
+      "revision": 1393710874,
+      "next": "Communication"
+    },
+    "Communication": {
+      "revision": 1392646064,
+      "next": "Information"
+    },
+    "Information": {
+      "revision": 1393784885,
+      "next": "Abstract and concrete"
+    },
+    "Abstract and concrete": {
+      "revision": 1394216102,
+      "next": "Philosophy"
+    },
+    "Philosophy": {
+      "revision": 1393893747,
+      "next": "Existence"
+    },
+    "Jazz": {
+      "revision": 1392433027,
+      "next": "Music genre"
+    },
+    "Music genre": {
+      "revision": 1386362773,
+      "next": "Music"
+    },
+    "Music": {
+      "revision": 1386841025,
+      "next": "Sound"
+    },
+    "Sound": {
+      "revision": 1394020153,
+      "next": "Phenomenon"
+    },
+    "Phenomenon": {
+      "revision": 1388465463,
+      "next": "Observable"
+    },
+    "Observable": {
+      "revision": 1373773974,
+      "next": "Physics"
+    },
+    "Tokyo": {
+      "revision": 1393388005,
+      "next": "Capital of Japan"
+    },
+    "Capital of Japan": {
+      "revision": 1382800409,
+      "next": "Tokyo"
+    },
+    "Banana": {
+      "revision": 1393553294,
+      "next": "Fruit"
+    },
+    "Fruit": {
+      "revision": 1391687558,
+      "next": "Botany"
+    },
+    "Botany": {
+      "revision": 1394219511,
+      "next": "Natural science"
+    },
+    "Natural science": {
+      "revision": 1391300860,
+      "next": "Empirical science"
+    },
+    "Empiricism": {
+      "revision": 1394106688,
+      "next": "Epistemology"
+    },
+    "Epistemology": {
+      "revision": 1393809183,
+      "next": "Philosophy"
+    },
+    "Earth": {
+      "revision": 1393442971,
+      "next": "Planet"
+    },
+    "Planet": {
+      "revision": 1393828422,
+      "next": "Hydrostatic equilibrium"
+    },
+    "Hydrostatic equilibrium": {
+      "revision": 1390332352,
+      "next": "Fluid mechanics"
+    },
+    "Fluid mechanics": {
+      "revision": 1376696308,
+      "next": "Physics"
+    },
+    "Asmadin Bari": {
+      "revision": 1258248294,
+      "next": "Harar"
+    },
+    "Harar": {
+      "revision": 1393228908,
+      "next": "List of cities with defensive walls"
+    },
+    "List of cities with defensive walls": {
+      "revision": 1392100698,
+      "next": "Defensive wall"
+    },
+    "Defensive wall": {
+      "revision": 1388352523,
+      "next": "Fortification"
+    },
+    "Fortification": {
+      "revision": 1388352247,
+      "next": "Military"
+    },
+    "Military": {
+      "revision": 1384608525,
+      "next": "Weapon"
+    },
+    "Weapon": {
+      "revision": 1390200798,
+      "next": "Death"
+    },
+    "Death": {
+      "revision": 1393559146,
+      "next": "Life"
+    },
+    "Life": {
+      "revision": 1392850349,
+      "next": "Matter"
+    },
+    "Matter": {
+      "revision": 1393666671,
+      "next": "Outline of physical science"
+    },
+    "Outline of physical science": {
+      "revision": 1392063955,
+      "next": "Natural science"
+    },
+    "Riding on Air": {
+      "revision": 1379616827,
+      "next": "Edward Sedgwick"
+    },
+    "Edward Sedgwick": {
+      "revision": 1372603646,
+      "next": "Film director"
+    },
+    "Film director": {
+      "revision": 1378475536,
+      "next": "Film"
+    },
+    "Film": {
+      "revision": 1393062921,
+      "next": "Visual arts"
+    },
+    "Visual arts": {
+      "revision": 1392344215,
+      "next": "Art"
+    },
+    "Art": {
+      "revision": 1392403757,
+      "next": "Works of art"
+    },
+    "Work of art": {
+      "revision": 1393424127,
+      "next": "Aesthetics"
+    },
+    "Aesthetics": {
+      "revision": 1392660869,
+      "next": "Philosophy"
+    },
+    "Wild Weißeritz": {
+      "revision": 1374575624,
+      "next": "Czech Republic"
+    },
+    "Czech Republic": {
+      "revision": 1393407700,
+      "next": "Landlocked country"
+    },
+    "Landlocked country": {
+      "revision": 1390506701,
+      "next": "Country"
+    },
+    "Country": {
+      "revision": 1387082661,
+      "next": "Earth"
+    },
+    "Charles S. Witkowski": {
+      "revision": 1384320530,
+      "next": "Jersey City, New Jersey"
+    },
+    "Jersey City, New Jersey": {
+      "revision": 1394189081,
+      "next": "List of municipalities in New Jersey"
+    },
+    "List of municipalities in New Jersey": {
+      "revision": 1388788678,
+      "next": "New Jersey"
+    },
+    "New Jersey": {
+      "revision": 1394143354,
+      "next": "U.S. state"
+    },
+    "U.S. state": {
+      "revision": 1394082650,
+      "next": "United States"
+    },
+    "United States": {
+      "revision": 1393870264,
+      "next": "North America"
+    },
+    "North America": {
+      "revision": 1391268342,
+      "next": "Continent"
+    },
+    "Continent": {
+      "revision": 1391094201,
+      "next": "Region"
+    },
+    "Region": {
+      "revision": 1392871698,
+      "next": "Geography"
+    },
+    "Geography": {
+      "revision": 1390054605,
+      "next": "Earth"
+    },
+    "Prostitution in Saudi Arabia": {
+      "revision": 1393188808,
+      "next": "Prostitution"
+    },
+    "Prostitution": {
+      "revision": 1393100625,
+      "next": "Sex work"
+    },
+    "Sex work": {
+      "revision": 1393190891,
+      "next": "Trade"
+    },
+    "Trade": {
+      "revision": 1393637981,
+      "next": "Value (economics)"
+    },
+    "Value (economics)": {
+      "revision": 1387751376,
+      "next": "Economics"
+    },
+    "Economics": {
+      "revision": 1385538437,
+      "next": "Social science"
+    },
+    "Social science": {
+      "revision": 1394137311,
+      "next": "Branches of science"
+    },
+    "Branches of science": {
+      "revision": 1388881024,
+      "next": "Basic sciences"
+    },
+    "Basic research": {
+      "revision": 1383224713,
+      "next": "Scientific research"
+    },
+    "Scientific method": {
+      "revision": 1393313703,
+      "next": "Empirical evidence"
+    },
+    "Empirical evidence": {
+      "revision": 1390949508,
+      "next": "Evidence"
+    },
+    "Evidence": {
+      "revision": 1386588677,
+      "next": "Proposition"
+    },
+    "Proposition": {
+      "revision": 1394009252,
+      "next": "Meaning (philosophy)"
+    },
+    "Meaning (philosophy)": {
+      "revision": 1393827484,
+      "next": "Event (philosophy)"
+    },
+    "Event (philosophy)": {
+      "revision": 1388477914,
+      "next": "Philosophy"
+    },
+    "Mindelo (Vila do Conde)": {
+      "revision": 1376770897,
+      "next": "Vila do Conde Municipality"
+    },
+    "Vila do Conde": {
+      "revision": 1386926899,
+      "next": "Norte Region, Portugal"
+    },
+    "North Region, Portugal": {
+      "revision": 1392166530,
+      "next": "Portugal"
+    },
+    "Portugal": {
+      "revision": 1393770190,
+      "next": "Southwestern Europe"
+    },
+    "Regions of Europe": {
+      "revision": 1386717141,
+      "next": "Europe"
+    },
+    "Europe": {
+      "revision": 1394074007,
+      "next": "Continent"
+    },
+    "Latin literature": {
+      "revision": 1385064629,
+      "next": "Latin"
+    },
+    "Moon": {
+      "revision": 1393886968,
+      "next": "Natural satellite"
+    },
+    "Natural satellite": {
+      "revision": 1386948481,
+      "next": "Astronomical object"
+    },
+    "Astronomical object": {
+      "revision": 1389514502,
+      "next": "Universe"
+    },
+    "Universe": {
+      "revision": 1390963359,
+      "next": "Existence"
+    },
+    "Chess": {
+      "revision": 1393513728,
+      "next": "Board game"
+    },
+    "Board game": {
+      "revision": 1393206375,
+      "next": "Tabletop game"
+    },
+    "Tabletop game": {
+      "revision": 1394227101,
+      "next": "Game"
+    },
+    "Game": {
+      "revision": 1392780218,
+      "next": "Recreation"
+    },
+    "Recreation": {
+      "revision": 1394135280,
+      "next": "Leisure"
+    },
+    "Leisure": {
+      "revision": 1393451112,
+      "next": "Time"
+    },
+    "Time": {
+      "revision": 1394216026,
+      "next": "Existence"
+    },
+    "Coffee": {
+      "revision": 1393997983,
+      "next": "Coffee brew"
+    },
+    "Coffee preparation": {
+      "revision": 1394080609,
+      "next": "Coffee"
+    },
+    "Matthew the Scot": {
+      "revision": 1264363718,
+      "next": "Chancellor of Scotland"
+    },
+    "Lord Chancellor of Scotland": {
+      "revision": 1388094765,
+      "next": "Great Officers of State (United Kingdom)"
+    },
+    "Great Officers of State (United Kingdom)": {
+      "revision": 1366606366,
+      "next": "United Kingdom"
+    },
+    "United Kingdom": {
+      "revision": 1394119981,
+      "next": "Northwestern Europe"
+    },
+    "Northwestern Europe": {
+      "revision": 1373591941,
+      "next": "Subregion"
+    },
+    "Subregion": {
+      "revision": 1393996429,
+      "next": "Region"
+    },
+    "Óscar Herrera": {
+      "revision": 1364485616,
+      "next": null
+    },
+    "Love Ain't Here Anymore": {
+      "revision": 1390599673,
+      "next": "Boy band"
+    },
+    "Boy band": {
+      "revision": 1391665734,
+      "next": "Vocal group"
+    },
+    "Musical ensemble": {
+      "revision": 1387459058,
+      "next": "Instrumental music"
+    },
+    "Instrumental": {
+      "revision": 1389860934,
+      "next": "Music"
+    },
+    "Ananda College": {
+      "revision": 1388782116,
+      "next": "Colombo"
+    },
+    "Colombo": {
+      "revision": 1389409625,
+      "next": "Sri Lanka"
+    },
+    "Sri Lanka": {
+      "revision": 1394074562,
+      "next": "Dominion of Ceylon"
+    },
+    "Dominion of Ceylon": {
+      "revision": 1393275679,
+      "next": "Commonwealth of Nations"
+    },
+    "Commonwealth of Nations": {
+      "revision": 1393470500,
+      "next": "International organization"
+    },
+    "International organization": {
+      "revision": 1389939767,
+      "next": "Treaty"
+    },
+    "Treaty": {
+      "revision": 1394018958,
+      "next": "Sovereign state"
+    },
+    "Sovereign state": {
+      "revision": 1393983470,
+      "next": "State (polity)"
+    },
+    "State (polity)": {
+      "revision": 1392847976,
+      "next": "Politics"
+    },
+    "Politics": {
+      "revision": 1394212348,
+      "next": "Society"
+    },
+    "Society": {
+      "revision": 1390576669,
+      "next": "Social group"
+    },
+    "Social group": {
+      "revision": 1384619349,
+      "next": "Social science"
+    },
+    "Minami-Alps Akaishi Onsen Shirakaba-so": {
+      "revision": 1383954006,
+      "next": "Shizuoka City"
+    },
+    "Shizuoka (city)": {
+      "revision": 1388922982,
+      "next": "Shizuoka Prefecture"
+    },
+    "Shizuoka Prefecture": {
+      "revision": 1394167420,
+      "next": "Prefectures of Japan"
+    },
+    "Prefectures of Japan": {
+      "revision": 1388918210,
+      "next": "Japan"
+    },
+    "Japan": {
+      "revision": 1393608866,
+      "next": "Island country"
+    },
+    "Island country": {
+      "revision": 1392616106,
+      "next": "Country"
+    },
+    "Pir Baba Ali": {
+      "revision": 1377375689,
+      "next": "Panjeh Ali Rural District"
+    },
+    "Panjeh Ali-ye Shomali Rural District": {
+      "revision": 1377352118,
+      "next": "Central District (Qorveh County)"
+    },
+    "Central District (Qorveh County)": {
+      "revision": 1375462260,
+      "next": "Qorveh County"
+    },
+    "Qorveh County": {
+      "revision": 1376579919,
+      "next": "Kurdistan province"
+    },
+    "Kurdistan province": {
+      "revision": 1376580806,
+      "next": "Provinces of Iran"
+    },
+    "Provinces of Iran": {
+      "revision": 1393820045,
+      "next": "Iran"
+    },
+    "Iran": {
+      "revision": 1394098919,
+      "next": "West Asia"
+    },
+    "West Asia": {
+      "revision": 1392621311,
+      "next": "Asia"
+    },
+    "Asia": {
+      "revision": 1392860467,
+      "next": "Continent"
+    },
+    "Master of the Burgundian Prelates": {
+      "revision": 1384428910,
+      "next": "Notname"
+    },
+    "Notname": {
+      "revision": 1385359650,
+      "next": "Art history"
+    },
+    "Art history": {
+      "revision": 1388261771,
+      "next": "Academic discipline"
+    },
+    "Academic discipline": {
+      "revision": 1386380316,
+      "next": "Knowledge"
+    },
+    "Pseudorhaphitoma pyramis": {
+      "revision": 1219361347,
+      "next": "Sea snail"
+    },
+    "Sea snail": {
+      "revision": 1390009441,
+      "next": "Marine life"
+    },
+    "Marine life": {
+      "revision": 1390221365,
+      "next": "Ecological communities"
+    },
+    "Community (ecology)": {
+      "revision": 1390043007,
+      "next": "Association (ecology)"
+    },
+    "Association (ecology)": {
+      "revision": 1362222839,
+      "next": "Phytosociology"
+    },
+    "Phytosociology": {
+      "revision": 1348866347,
+      "next": "Empirical evidence"
+    },
+    "Soe Moe Thu": {
+      "revision": 1378320381,
+      "next": "Medical doctor"
+    },
+    "Medical doctor": {
+      "revision": 1386070038,
+      "next": "Health professional"
+    },
+    "Health professional": {
+      "revision": 1385652808,
+      "next": "Health care"
+    },
+    "Health care": {
+      "revision": 1388305426,
+      "next": "Health"
+    },
+    "Health": {
+      "revision": 1392773233,
+      "next": "Well-being"
+    },
+    "Well-being": {
+      "revision": 1393557578,
+      "next": "Intrinsic value (ethics)"
+    },
+    "Intrinsic value (ethics)": {
+      "revision": 1392963221,
+      "next": "Ethics"
+    },
+    "Ethics": {
+      "revision": 1394062261,
+      "next": "Philosophy"
+    },
+    "Mahaprasthaner Pathey": {
+      "revision": 1390404300,
+      "next": "Bengali language"
+    },
+    "Bengali language": {
+      "revision": 1394234745,
+      "next": "Endonym and exonym"
+    },
+    "Endonym and exonym": {
+      "revision": 1394074265,
+      "next": "Speech community"
+    },
+    "Speech community": {
+      "revision": 1255180930,
+      "next": "Usage (language)"
+    },
+    "Usage (language)": {
+      "revision": 1374637423,
+      "next": "Language"
+    },
+    "Victorian Railways Long W type carriage": {
+      "revision": 1394236218,
+      "next": "Passenger car (rail)"
+    },
+    "Passenger railroad car": {
+      "revision": 1386329634,
+      "next": "Railroad car"
+    },
+    "Railroad car": {
+      "revision": 1381875709,
+      "next": "Vehicle"
+    },
+    "Clayton Valli": {
+      "revision": 1391231240,
+      "next": "American Sign Language"
+    },
+    "American Sign Language": {
+      "revision": 1394024488,
+      "next": "Natural language"
+    },
+    "Natural language": {
+      "revision": 1393183399,
+      "next": "Spoken language"
+    },
+    "Spoken language": {
+      "revision": 1373299753,
+      "next": "Communication"
+    },
+    "Hafsatu Kamara": {
+      "revision": 1390217265,
+      "next": "Sprint (running)"
+    },
+    "Sprint (running)": {
+      "revision": 1393799786,
+      "next": "Running"
+    },
+    "Running": {
+      "revision": 1391566140,
+      "next": "Terrestrial locomotion"
+    },
+    "Terrestrial locomotion": {
+      "revision": 1392174835,
+      "next": "Motion"
+    },
+    "Waldemar Theodore Schaller": {
+      "revision": 1379522857,
+      "next": "United States Geological Survey"
+    },
+    "United States Geological Survey": {
+      "revision": 1393025946,
+      "next": "Government agency"
+    },
+    "Government agency": {
+      "revision": 1393991067,
+      "next": "Bureaucracy"
+    },
+    "Bureaucracy": {
+      "revision": 1392626194,
+      "next": "Organization"
+    },
+    "Organization": {
+      "revision": 1386182669,
+      "next": "Legal entity"
+    },
+    "Legal person": {
+      "revision": 1386804802,
+      "next": "Law"
+    },
+    "Law": {
+      "revision": 1389754599,
+      "next": "Government"
+    },
+    "Government": {
+      "revision": 1393804405,
+      "next": "State (polity)"
+    },
+    "Warmonger (novel)": {
+      "revision": 1384264201,
+      "next": "BBC Books"
+    },
+    "BBC Books": {
+      "revision": 1392764995,
+      "next": "Penguin Random House"
+    },
+    "Penguin Random House": {
+      "revision": 1392985270,
+      "next": "Multinational corporation"
+    },
+    "Multinational corporation": {
+      "revision": 1392280316,
+      "next": "Corporate"
+    },
+    "Corporation": {
+      "revision": 1391021132,
+      "next": "Entity"
+    },
+    "Entity": {
+      "revision": 1393915573,
+      "next": "Existence"
+    },
+    "Yasiin Bey discography": {
+      "revision": 1387658877,
+      "next": "Yasiin Bey"
+    },
+    "Yasiin Bey": {
+      "revision": 1393062125,
+      "next": "Political hip-hop"
+    },
+    "Political hip-hop": {
+      "revision": 1392631221,
+      "next": "Subgenre"
+    },
+    "Genre": {
+      "revision": 1393749367,
+      "next": "Communication"
+    },
+    "She's Funny That Way": {
+      "revision": 1390626107,
+      "next": "Neil Moret"
+    },
+    "Charles N. Daniels (music)": {
+      "revision": 1359453692,
+      "next": "ASCAP"
+    },
+    "American Society of Composers, Authors and Publishers": {
+      "revision": 1393374045,
+      "next": "Performance rights organisation"
+    },
+    "Performance rights organisation": {
+      "revision": 1383795559,
+      "next": "Royalties"
+    },
+    "Royalty payment": {
+      "revision": 1386237410,
+      "next": "License agreement"
+    },
+    "License": {
+      "revision": 1393258512,
+      "next": "Intellectual property"
+    },
+    "Intellectual property": {
+      "revision": 1393180888,
+      "next": "Property"
+    },
+    "Property": {
+      "revision": 1391086723,
+      "next": "Rights"
+    },
+    "Rights": {
+      "revision": 1393106650,
+      "next": "Law"
+    },
+    "Condor Tecnologias Não-Letais": {
+      "revision": 1390985927,
+      "next": "War industry"
+    },
+    "Arms industry": {
+      "revision": 1393822169,
+      "next": "Industry classification"
+    },
+    "Industry classification": {
+      "revision": 1394200804,
+      "next": "Economic taxonomy"
+    },
+    "Economic taxonomy": {
+      "revision": 1367524636,
+      "next": "United Nations"
+    },
+    "United Nations": {
+      "revision": 1393740053,
+      "next": "Intergovernmental organization"
+    },
+    "Ali Frioui": {
+      "revision": 1385363166,
+      "next": "Tunisia"
+    },
+    "Tunisia": {
+      "revision": 1393162552,
+      "next": "Maghreb"
+    },
+    "Maghreb": {
+      "revision": 1393843049,
+      "next": "Arab world"
+    },
+    "Arab world": {
+      "revision": 1390343075,
+      "next": "West Asia"
+    },
+    "Vinit Dhulap": {
+      "revision": 1389331575,
+      "next": "Cricket"
+    },
+    "Cricket": {
+      "revision": 1390137534,
+      "next": "Bat-and-ball games"
+    },
+    "Bat-and-ball games": {
+      "revision": 1392122333,
+      "next": "Team"
+    },
+    "Team": {
+      "revision": 1393469474,
+      "next": "Goal"
+    },
+    "Goal": {
+      "revision": 1373748567,
+      "next": "Idea"
+    },
+    "Idea": {
+      "revision": 1393082396,
+      "next": "Thought"
+    },
+    "Thought": {
+      "revision": 1391469127,
+      "next": "Cognition"
+    },
+    "Cognition": {
+      "revision": 1394192783,
+      "next": "Knowledge"
+    },
+    "Hysminai": {
+      "revision": 1358921983,
+      "next": "Greek mythology"
+    },
+    "Greek mythology": {
+      "revision": 1393771837,
+      "next": "Myth"
+    },
+    "Myth": {
+      "revision": 1390985147,
+      "next": "Genre"
+    },
+    "Quercus pinnativenulosa": {
+      "revision": 1362775750,
+      "next": "Oak"
+    },
+    "Oak": {
+      "revision": 1392068274,
+      "next": "Hardwood"
+    },
+    "Hardwood": {
+      "revision": 1386549649,
+      "next": "Wood"
+    },
+    "Wood": {
+      "revision": 1393909474,
+      "next": "Material"
+    },
+    "Material": {
+      "revision": 1394140525,
+      "next": "Matter"
+    },
+    "Bill Reineke": {
+      "revision": 1393590682,
+      "next": "Ohio State Senate"
+    },
+    "Ohio Senate": {
+      "revision": 1388744168,
+      "next": "Upper house"
+    },
+    "Upper house": {
+      "revision": 1393379030,
+      "next": "Legislative chamber"
+    },
+    "Legislative chamber": {
+      "revision": 1381626344,
+      "next": "Deliberative assembly"
+    },
+    "Deliberative assembly": {
+      "revision": 1375740013,
+      "next": "Deliberation"
+    },
+    "Deliberation": {
+      "revision": 1360647142,
+      "next": "Voting"
+    },
+    "Voting": {
+      "revision": 1391618946,
+      "next": "Collective decision making"
+    },
+    "Group decision-making": {
+      "revision": 1392646027,
+      "next": "Choice"
+    },
+    "Choice": {
+      "revision": 1387462944,
+      "next": "Motivation"
+    },
+    "Motivation": {
+      "revision": 1390565968,
+      "next": "Mental state"
+    },
+    "Mental state": {
+      "revision": 1391463987,
+      "next": "Mind"
+    },
+    "Mind": {
+      "revision": 1394158892,
+      "next": "Thought"
+    },
+    "Belle Air Plantation": {
+      "revision": 1393925321,
+      "next": "Historic house"
+    },
+    "Historic house": {
+      "revision": 1324515580,
+      "next": "Historic house museum"
+    },
+    "Historic house museum": {
+      "revision": 1385624289,
+      "next": "House"
+    },
+    "House": {
+      "revision": 1393872941,
+      "next": "Building"
+    },
+    "Building": {
+      "revision": 1392669390,
+      "next": "Structure"
+    },
+    "Structure": {
+      "revision": 1394216020,
+      "next": "System"
+    },
+    "System": {
+      "revision": 1394151413,
+      "next": "Open system (systems theory)"
+    },
+    "Open system (systems theory)": {
+      "revision": 1373958783,
+      "next": "Isolated system"
+    },
+    "Isolated system": {
+      "revision": 1389052203,
+      "next": "Outline of physical science"
+    },
+    "Ruthann Knudson": {
+      "revision": 1293706820,
+      "next": "Archaeology"
+    },
+    "Archaeology": {
+      "revision": 1389335970,
+      "next": "Analysis"
+    },
+    "Analysis": {
+      "revision": 1393572940,
+      "next": "Complexity"
+    },
+    "Complexity": {
+      "revision": 1393799208,
+      "next": "System"
+    },
+    "One Bright Day (play)": {
+      "revision": 1387269380,
+      "next": "House Jameson"
+    },
+    "House Jameson": {
+      "revision": 1380436217,
+      "next": "Old-time radio"
+    },
+    "Golden Age of Radio": {
+      "revision": 1388623275,
+      "next": "Radio in the United States"
+    },
+    "Radio in the United States": {
+      "revision": 1393599141,
+      "next": "Radio broadcasting"
+    },
+    "Radio broadcasting": {
+      "revision": 1390550747,
+      "next": "Signal"
+    },
+    "Signal": {
+      "revision": 1393585295,
+      "next": "Signal transmission"
+    },
+    "Signal transmission": {
+      "revision": 1378301772,
+      "next": "Telecommunications"
+    },
+    "Telecommunications": {
+      "revision": 1393181702,
+      "next": "Information"
+    },
+    "Japanese destroyer Isokaze": {
+      "revision": 1047548045,
+      "next": null
+    },
+    "Al-Shabab": {
+      "revision": 1327672168,
+      "next": null
+    },
+    "Port Chester Clippers": {
+      "revision": 1360772939,
+      "next": "Minor league"
+    },
+    "Minor league": {
+      "revision": 1393208980,
+      "next": "Sports league"
+    },
+    "Sports league": {
+      "revision": 1378365759,
+      "next": "Sports team"
+    },
+    "Sports team": {
+      "revision": 1391551601,
+      "next": "Team sport"
+    },
+    "Team sport": {
+      "revision": 1389082228,
+      "next": "Sport"
+    },
+    "Sport": {
+      "revision": 1393743491,
+      "next": "Physical activity"
+    },
+    "Physical activity": {
+      "revision": 1389538666,
+      "next": "Skeletal muscle"
+    },
+    "Skeletal muscle": {
+      "revision": 1393425024,
+      "next": "Vertebrate"
+    },
+    "Vertebrate": {
+      "revision": 1393052251,
+      "next": "Animal"
+    },
+    "Animal": {
+      "revision": 1393228453,
+      "next": "Multicellular"
+    },
+    "Multicellular organism": {
+      "revision": 1385088910,
+      "next": "Organism"
+    },
+    "Organism": {
+      "revision": 1392091272,
+      "next": "Life"
+    },
+    "Mansfield Speedway": {
+      "revision": 1392606478,
+      "next": "Dirt track racing"
+    },
+    "Dirt track racing": {
+      "revision": 1391826934,
+      "next": "Sprint car racing"
+    },
+    "Sprint car racing": {
+      "revision": 1375067618,
+      "next": "Open-wheel car"
+    },
+    "Open-wheel car": {
+      "revision": 1389251251,
+      "next": "Sports car"
+    },
+    "Sports car": {
+      "revision": 1392753744,
+      "next": "Automobile"
+    },
+    "Car": {
+      "revision": 1394043969,
+      "next": "Motor vehicle"
+    },
+    "Motor vehicle": {
+      "revision": 1389726816,
+      "next": "Vehicle"
+    },
+    "Alijah Martin": {
+      "revision": 1392136263,
+      "next": "Basketball"
+    },
+    "Basketball": {
+      "revision": 1392536298,
+      "next": "Team sport"
+    },
+    "Freddie Hogg": {
+      "revision": 1382426770,
+      "next": "Association football"
+    },
+    "Association football": {
+      "revision": 1393354734,
+      "next": "Team sport"
+    },
+    "Naadu": {
+      "revision": 1341409710,
+      "next": "Tamil language"
+    },
+    "Tamil language": {
+      "revision": 1394230848,
+      "next": "Dravidian language"
+    },
+    "Dravidian languages": {
+      "revision": 1394231344,
+      "next": "Language family"
+    },
+    "Language family": {
+      "revision": 1394067122,
+      "next": "Language"
+    },
+    "Little Cedar River": {
+      "revision": 900046711,
+      "next": null
+    },
+    "List of accolades received by Lady Bird (film)": {
+      "revision": 1390055621,
+      "next": "Coming-of-age story"
+    },
+    "Coming-of-age story": {
+      "revision": 1368560996,
+      "next": "Genre studies"
+    },
+    "Genre studies": {
+      "revision": 1368783879,
+      "next": "Critical theory"
+    },
+    "Critical theory": {
+      "revision": 1391231435,
+      "next": "School of thought"
+    },
+    "School of thought": {
+      "revision": 1342565601,
+      "next": "Opinion"
+    },
+    "Opinion": {
+      "revision": 1388849184,
+      "next": "Judgement"
+    },
+    "Judgement": {
+      "revision": 1393047928,
+      "next": "Evaluation"
+    },
+    "Evaluation": {
+      "revision": 1382038942,
+      "next": "Common usage"
+    },
+    "130th Division": {
+      "revision": 1378375245,
+      "next": null
+    },
+    "Catholic University of Korea": {
+      "revision": 1383773643,
+      "next": "Private university"
+    },
+    "Private university": {
+      "revision": 1393390673,
+      "next": "Tertiary education"
+    },
+    "Tertiary education": {
+      "revision": 1392649301,
+      "next": "Compulsory education"
+    },
+    "Compulsory education": {
+      "revision": 1393371183,
+      "next": "Education"
+    },
+    "Education": {
+      "revision": 1393560108,
+      "next": "Knowledge"
+    },
+    "Mikhail Kukushkin": {
+      "revision": 1388773642,
+      "next": "Tennis"
+    },
+    "Tennis": {
+      "revision": 1389779890,
+      "next": "List of racket sports"
+    },
+    "List of racket sports": {
+      "revision": 1381585635,
+      "next": "Game"
+    },
+    "Final Exit": {
+      "revision": 1384248663,
+      "next": "Derek Humphry"
+    },
+    "Derek Humphry": {
+      "revision": 1381068383,
+      "next": "Assisted suicide"
+    },
+    "Assisted suicide": {
+      "revision": 1393494812,
+      "next": "Suicide"
+    },
+    "Suicide": {
+      "revision": 1394217553,
+      "next": "Death"
+    },
+    "Lythrum intermedium": {
+      "revision": 1337403059,
+      "next": "Flowering plant"
+    },
+    "Flowering plant": {
+      "revision": 1393362084,
+      "next": "Plant"
+    },
+    "Plant": {
+      "revision": 1390651121,
+      "next": "Eukaryote"
+    },
+    "Eukaryote": {
+      "revision": 1393822233,
+      "next": "Cell (biology)"
+    },
+    "Cell (biology)": {
+      "revision": 1393633116,
+      "next": "Life"
+    },
+    "San Antonio Texans": {
+      "revision": 1387928211,
+      "next": "Canadian Football League"
+    },
+    "Canadian Football League": {
+      "revision": 1394126267,
+      "next": "Canadian football"
+    },
+    "Canadian football": {
+      "revision": 1390757912,
+      "next": "Sports in Canada"
+    },
+    "Sports in Canada": {
+      "revision": 1393458064,
+      "next": "History of Canadian sports"
+    },
+    "History of Canadian sports": {
+      "revision": 1392370931,
+      "next": "Sports in Canada"
+    },
+    "Have You Forgotten?": {
+      "revision": 1390495093,
+      "next": "September 11 attacks"
+    },
+    "September 11 attacks": {
+      "revision": 1394113235,
+      "next": "Suicide attacks"
+    },
+    "Suicide attack": {
+      "revision": 1393129510,
+      "next": "Strike (attack)"
+    },
+    "Strike (attack)": {
+      "revision": 1378059738,
+      "next": "Human body"
+    },
+    "Human body": {
+      "revision": 1393423958,
+      "next": "Human"
+    },
+    "Human": {
+      "revision": 1394195650,
+      "next": "Species"
+    },
+    "Species": {
+      "revision": 1393230438,
+      "next": "Taxonomy (biology)"
+    },
+    "Taxonomy (biology)": {
+      "revision": 1386944368,
+      "next": "Biology"
+    },
+    "Biology": {
+      "revision": 1393628716,
+      "next": "Scientific study"
+    },
+    "Scientific study": {
+      "revision": 1373796289,
+      "next": "Knowledge"
+    },
+    "Donna Faragher": {
+      "revision": 1390217606,
+      "next": "Western Australian Liberal Party"
+    },
+    "Western Australian Liberal Party": {
+      "revision": 1389027231,
+      "next": "Liberal Party of Australia"
+    },
+    "Liberal Party of Australia": {
+      "revision": 1393493390,
+      "next": "Conservatism in Australia"
+    },
+    "Conservatism in Australia": {
+      "revision": 1391704543,
+      "next": "Conservatism"
+    },
+    "Conservatism": {
+      "revision": 1393713286,
+      "next": "Philosophy of culture"
+    },
+    "Philosophy of culture": {
+      "revision": 1389582789,
+      "next": "Philosophy"
+    },
+    "Dorcadion arietinum": {
+      "revision": 1393793982,
+      "next": "Beetle"
+    },
+    "Beetle": {
+      "revision": 1393117060,
+      "next": "Insect"
+    },
+    "Insect": {
+      "revision": 1394141057,
+      "next": "Invertebrate"
+    },
+    "Invertebrate": {
+      "revision": 1392674497,
+      "next": "Animal"
+    },
+    "848 Naval Air Squadron": {
+      "revision": 1390965617,
+      "next": "Fleet Air Arm"
+    },
+    "Fleet Air Arm": {
+      "revision": 1394094763,
+      "next": "Naval aviation"
+    },
+    "Naval aviation": {
+      "revision": 1391773139,
+      "next": "Military aviation"
+    },
+    "Military aviation": {
+      "revision": 1384643620,
+      "next": "Military aircraft"
+    },
+    "Military aircraft": {
+      "revision": 1393456614,
+      "next": "Fixed-wing aircraft"
+    },
+    "Fixed-wing aircraft": {
+      "revision": 1393922679,
+      "next": "Aircraft"
+    },
+    "Aircraft": {
+      "revision": 1394179505,
+      "next": "Vehicle"
+    },
+    "Sha Tau Kok Public Pier": {
+      "revision": 1337829746,
+      "next": "Pier"
+    },
+    "Pier": {
+      "revision": 1377030444,
+      "next": "Body of water"
+    },
+    "Body of water": {
+      "revision": 1392835693,
+      "next": "Water"
+    },
+    "Water": {
+      "revision": 1393602052,
+      "next": "Inorganic compound"
+    },
+    "Inorganic compound": {
+      "revision": 1343565646,
+      "next": "Chemical compound"
+    },
+    "Chemical compound": {
+      "revision": 1377531815,
+      "next": "Chemical substance"
+    },
+    "Substance (chemistry)": {
+      "revision": 1392967944,
+      "next": "Chemistry"
+    },
+    "Chemistry": {
+      "revision": 1393278899,
+      "next": "Matter"
+    },
+    "Wagner's mustached bat": {
+      "revision": 1315367451,
+      "next": "Bat"
+    },
+    "Bat": {
+      "revision": 1392830640,
+      "next": "Bat wing development"
+    },
+    "Bat wing development": {
+      "revision": 1358318830,
+      "next": "Chiroptera"
+    },
+    "Sata, Kagoshima": {
+      "revision": 1346598289,
+      "next": "List of towns in Japan"
+    },
+    "List of towns in Japan": {
+      "revision": 1384430974,
+      "next": "Local government"
+    },
+    "Local government": {
+      "revision": 1393481995,
+      "next": "Governance"
+    },
+    "Governance": {
+      "revision": 1390583177,
+      "next": "Process"
+    },
+    "Process": {
+      "revision": 1370056583,
+      "next": "Action (philosophy)"
+    },
+    "Action (philosophy)": {
+      "revision": 1386057171,
+      "next": "Philosophy"
+    },
+    "List of Derry City F.C. seasons": {
+      "revision": 1384369603,
+      "next": "Derry City Football Club"
+    },
+    "Derry City F.C.": {
+      "revision": 1392522078,
+      "next": "Association football"
+    },
+    "Syrian revolution": {
+      "revision": 1394170176,
+      "next": "Syria"
+    },
+    "Syria": {
+      "revision": 1393128518,
+      "next": "West Asia"
+    },
+    "Esencia": {
+      "revision": 1347933210,
+      "next": "Puerto Rico"
+    },
+    "Puerto Rico": {
+      "revision": 1393575872,
+      "next": "Government of Puerto Rico"
+    },
+    "Government of Puerto Rico": {
+      "revision": 1393321729,
+      "next": "Geography of Puerto Rico"
+    },
+    "Geography of Puerto Rico": {
+      "revision": 1393388351,
+      "next": "Puerto Rico"
+    },
+    "Souris, North Dakota": {
+      "revision": 1374935653,
+      "next": "Bottineau County, North Dakota"
+    },
+    "Bottineau County, North Dakota": {
+      "revision": 1384794316,
+      "next": "County (United States)"
+    },
+    "County (United States)": {
+      "revision": 1391927924,
+      "next": "United States"
+    },
+    "Arthur Tansley": {
+      "revision": 1337127781,
+      "next": "Linnean Society of London"
+    },
+    "Linnean Society of London": {
+      "revision": 1382787481,
+      "next": "Learned society"
+    },
+    "Learned society": {
+      "revision": 1389872196,
+      "next": "Organization"
+    },
+    "Destination Victoria Station": {
+      "revision": 1393179910,
+      "next": "Johnny Cash"
+    },
+    "Johnny Cash": {
+      "revision": 1392023098,
+      "next": "Bass-baritone"
+    },
+    "Bass-baritone": {
+      "revision": 1310627748,
+      "next": "Bass (voice type)"
+    },
+    "Bass (voice type)": {
+      "revision": 1381947939,
+      "next": "Classical music"
+    },
+    "Classical music": {
+      "revision": 1391776822,
+      "next": "Art music"
+    },
+    "Art music": {
+      "revision": 1364046147,
+      "next": "High culture"
+    },
+    "High culture": {
+      "revision": 1385650550,
+      "next": "Culture"
+    },
+    "Culture": {
+      "revision": 1391071193,
+      "next": "Social behavior"
+    },
+    "Social behavior": {
+      "revision": 1384826513,
+      "next": "Behavior"
+    },
+    "Behavior": {
+      "revision": 1392956781,
+      "next": "Organism"
+    },
+    "More Vegas Games": {
+      "revision": 1382771762,
+      "next": "Chatsworth, Los Angeles"
+    },
+    "Chatsworth, Los Angeles": {
+      "revision": 1393011829,
+      "next": "Los Angeles, California"
+    },
+    "Los Angeles": {
+      "revision": 1393783967,
+      "next": "List of municipalities in California"
+    },
+    "List of municipalities in California": {
+      "revision": 1393295103,
+      "next": "California"
+    },
+    "California": {
+      "revision": 1394004088,
+      "next": "U.S. state"
+    },
+    "USC School of Dramatic Arts": {
+      "revision": 1380958607,
+      "next": "Private school"
+    },
+    "Private school": {
+      "revision": 1390186559,
+      "next": "School"
+    },
+    "School": {
+      "revision": 1391593254,
+      "next": "Educational institution"
+    },
+    "Educational institution": {
+      "revision": 1392571397,
+      "next": "Education"
+    },
+    "Doncaster Archives": {
+      "revision": 1167453165,
+      "next": "Doncaster"
+    },
+    "Doncaster": {
+      "revision": 1382914172,
+      "next": "City status in the United Kingdom"
+    },
+    "City status in the United Kingdom": {
+      "revision": 1392297973,
+      "next": "The Crown"
+    },
+    "The Crown": {
+      "revision": 1393865122,
+      "next": "Commonwealth realm"
+    },
+    "Commonwealth realm": {
+      "revision": 1393056984,
+      "next": "Sovereign state"
+    },
+    "Out of the Shadow (1961 film)": {
+      "revision": 1361395777,
+      "next": "Thriller film"
+    },
+    "Thriller film": {
+      "revision": 1392099219,
+      "next": "Film genre"
+    },
+    "Film genre": {
+      "revision": 1392100559,
+      "next": "Genre"
+    },
+    "National Register of Historic Places listings in Darke County, Ohio": {
+      "revision": 1393057722,
+      "next": "Darke County, Ohio"
+    },
+    "Darke County, Ohio": {
+      "revision": 1393791784,
+      "next": "County (United States)"
+    },
+    "Aizoon secundum": {
+      "revision": 1292704487,
+      "next": "Southern Africa"
+    },
+    "Southern Africa": {
+      "revision": 1390461059,
+      "next": "Africa"
+    },
+    "Africa": {
+      "revision": 1394121342,
+      "next": "Continent"
+    },
+    "Nana Janelidze": {
+      "revision": 1357069512,
+      "next": "Georgian people"
+    },
+    "Georgians": {
+      "revision": 1393731815,
+      "next": "Peoples of the Caucasus"
+    },
+    "Ethnic groups in the Caucasus": {
+      "revision": 1391471669,
+      "next": "Caucasus"
+    },
+    "Caucasus": {
+      "revision": 1394120445,
+      "next": "Geographical region"
+    },
+    "Arkalgud": {
+      "revision": 1391809569,
+      "next": "Panchayat town"
+    },
+    "Nagar panchayat": {
+      "revision": 1376570788,
+      "next": "India"
+    },
+    "India": {
+      "revision": 1394124323,
+      "next": "South Asia"
+    },
+    "South Asia": {
+      "revision": 1392861433,
+      "next": "Asia"
+    },
+    "Elías Moreira": {
+      "revision": 1385390363,
+      "next": "Association football"
+    },
+    "Anita Nair": {
+      "revision": 1392768820,
+      "next": "Shoranur"
+    },
+    "Shoranur": {
+      "revision": 1391133582,
+      "next": "Municipality"
+    },
+    "Municipality": {
+      "revision": 1393058898,
+      "next": "Administrative division"
+    },
+    "Administrative division": {
+      "revision": 1393224836,
+      "next": "Region"
+    },
+    "Belidzhi (selo)": {
+      "revision": 1378929441,
+      "next": "Types of inhabited localities in Russia"
+    },
+    "Classification of inhabited localities in Russia": {
+      "revision": 1390883032,
+      "next": "Post-Soviet states"
+    },
+    "Post-Soviet states": {
+      "revision": 1389192487,
+      "next": "List of sovereign states"
+    },
+    "List of sovereign states": {
+      "revision": 1394227974,
+      "next": "Sovereign state"
+    },
+    "The Rape of Europa (book)": {
+      "revision": 1384297766,
+      "next": "Lynn H. Nicholas"
+    },
+    "Lynn H. Nicholas": {
+      "revision": 1312734350,
+      "next": "Nazi plunder"
+    },
+    "Nazi plunder": {
+      "revision": 1391087958,
+      "next": "Nazi Germany"
+    },
+    "Nazi Germany": {
+      "revision": 1394088313,
+      "next": "German Reich"
+    },
+    "German Reich": {
+      "revision": 1393812596,
+      "next": "Nation state"
+    },
+    "Nation state": {
+      "revision": 1393157472,
+      "next": "State (polity)"
+    },
+    "1956 in Pakistan": {
+      "revision": 1340149413,
+      "next": null
+    },
+    "Lunenburg Historic District": {
+      "revision": 1391659792,
+      "next": "Historic district (United States)"
+    },
+    "Historic districts in the United States": {
+      "revision": 1370519957,
+      "next": "Historic district"
+    },
+    "Historic district": {
+      "revision": 1347516608,
+      "next": "City"
+    },
+    "City": {
+      "revision": 1393550557,
+      "next": "Human settlement"
+    },
+    "Human settlement": {
+      "revision": 1385040293,
+      "next": "People"
+    },
+    "People": {
+      "revision": 1389914408,
+      "next": "Public"
+    },
+    "Public": {
+      "revision": 1387951093,
+      "next": "Public relations"
+    },
+    "Public relations": {
+      "revision": 1389323759,
+      "next": "Organization"
+    },
+    "NGC 397": {
+      "revision": 1372958592,
+      "next": "Lenticular galaxy"
+    },
+    "Lenticular galaxy": {
+      "revision": 1390675077,
+      "next": "Galaxy morphological classification"
+    },
+    "Galaxy morphological classification": {
+      "revision": 1390676396,
+      "next": "Astronomer"
+    },
+    "Astronomer": {
+      "revision": 1391295597,
+      "next": "Scientist"
+    },
+    "Scientist": {
+      "revision": 1392853102,
+      "next": "Expert"
+    },
+    "Expert": {
+      "revision": 1390111819,
+      "next": "Understanding"
+    },
+    "Understanding": {
+      "revision": 1393671183,
+      "next": "Cognition"
+    },
+    "Grahway, New South Wales": {
+      "revision": 1377183989,
+      "next": "Rural locality"
+    },
+    "Rural area": {
+      "revision": 1386869019,
+      "next": "Town"
+    },
+    "Town": {
+      "revision": 1393042753,
+      "next": "Human settlement"
+    },
+    "Podalia annulipes": {
+      "revision": 1376276665,
+      "next": "Moth"
+    },
+    "Moth": {
+      "revision": 1393616566,
+      "next": "Pterygota"
+    },
+    "Pterygota": {
+      "revision": 1389964178,
+      "next": "Class (biology)"
+    },
+    "Class (taxonomy)": {
+      "revision": 1389455590,
+      "next": "Taxonomy (biology)"
+    },
+    "Szadzko": {
+      "revision": 1379595206,
+      "next": "Village"
+    },
+    "Village": {
+      "revision": 1393376365,
+      "next": "Human settlement"
+    },
+    "Novoselivka Persha": {
+      "revision": 1378598215,
+      "next": "Ocheretyne settlement hromada"
+    },
+    "Ocheretyne settlement hromada": {
+      "revision": 1374456901,
+      "next": "Hromada"
+    },
+    "Hromada": {
+      "revision": 1388576358,
+      "next": "Municipality"
+    },
+    "Maddale": {
+      "revision": 1321745540,
+      "next": "Uttara Kannada"
+    },
+    "Uttara Kannada": {
+      "revision": 1391205863,
+      "next": "States and territories of India"
+    },
+    "States and union territories of India": {
+      "revision": 1394137187,
+      "next": "India"
+    },
+    "Moonshines": {
+      "revision": 1390874923,
+      "next": "Country music"
+    },
+    "Country music": {
+      "revision": 1393886554,
+      "next": "Popular music"
+    },
+    "Popular music": {
+      "revision": 1389433004,
+      "next": "Music industry"
+    },
+    "Music industry": {
+      "revision": 1390854443,
+      "next": "Songwriter"
+    },
+    "Songwriter": {
+      "revision": 1386887236,
+      "next": "Musical composition"
+    },
+    "Musical composition": {
+      "revision": 1384964511,
+      "next": "Originality"
+    },
+    "Originality": {
+      "revision": 1391344530,
+      "next": "Replica"
+    },
+    "Replica": {
+      "revision": 1390276637,
+      "next": "Art"
+    },
+    "Frédérique Bernier": {
+      "revision": 1372322247,
+      "next": "Cégep de Saint-Laurent"
+    },
+    "Cégep de Saint-Laurent": {
+      "revision": 1389686311,
+      "next": "College education in Quebec"
+    },
+    "College education in Quebec": {
+      "revision": 1362404488,
+      "next": "Canada"
+    },
+    "Canada": {
+      "revision": 1393081128,
+      "next": "North America"
+    },
+    "Ivona": {
+      "revision": 1347577246,
+      "next": "Yvonne"
+    },
+    "Yvonne": {
+      "revision": 1391341371,
+      "next": "Given name"
+    },
+    "Given name": {
+      "revision": 1394185632,
+      "next": "Personal name"
+    },
+    "Personal name": {
+      "revision": 1391579157,
+      "next": "Name"
+    },
+    "Name": {
+      "revision": 1394011257,
+      "next": "Terminology"
+    },
+    "Terminology": {
+      "revision": 1379165337,
+      "next": "Word"
+    },
+    "Word": {
+      "revision": 1378709075,
+      "next": "Language"
+    },
+    "El-Sayed Mohamed": {
+      "revision": 1265544055,
+      "next": "Basketball"
+    },
+    "Payphone (song)": {
+      "revision": 1390638128,
+      "next": "Pop rock"
+    },
+    "Pop rock": {
+      "revision": 1391152967,
+      "next": "Rock music"
+    },
+    "Rock music": {
+      "revision": 1392639634,
+      "next": "Music genre"
+    },
+    "Roman Šimíček": {
+      "revision": 1383841290,
+      "next": "Czech people"
+    },
+    "Czechs": {
+      "revision": 1385879809,
+      "next": "West Slavs"
+    },
+    "West Slavs": {
+      "revision": 1385892259,
+      "next": "Slavic peoples"
+    },
+    "Slavs": {
+      "revision": 1392700321,
+      "next": "Slavic languages"
+    },
+    "Slavic languages": {
+      "revision": 1392572064,
+      "next": "Subgrouping"
+    },
+    "Subgrouping": {
+      "revision": 1392297868,
+      "next": "Linguistics"
+    },
+    "Linguistics": {
+      "revision": 1393658682,
+      "next": "Scientific study"
+    },
+    "Mantronix (video game)": {
+      "revision": 1381131155,
+      "next": "Isometric projection"
+    },
+    "Isometric projection": {
+      "revision": 1368905805,
+      "next": "Technical drawing"
+    },
+    "Technical drawing": {
+      "revision": 1382998648,
+      "next": "Visual communication"
+    },
+    "Visual communication": {
+      "revision": 1391406107,
+      "next": "Signage"
+    },
+    "Signage": {
+      "revision": 1393952200,
+      "next": "Symbol"
+    },
+    "Symbol": {
+      "revision": 1384727418,
+      "next": "Sign (semiotics)"
+    },
+    "Sign (semiotics)": {
+      "revision": 1384695156,
+      "next": "Semiotics"
+    },
+    "Semiotics": {
+      "revision": 1393839654,
+      "next": "Sign (semiotics)"
+    },
+    "Lane Mestepey": {
+      "revision": 1387870705,
+      "next": "LSU Tigers baseball"
+    },
+    "LSU Tigers baseball": {
+      "revision": 1389188567,
+      "next": "Louisiana State University"
+    },
+    "Louisiana State University": {
+      "revision": 1393157989,
+      "next": "Public university"
+    },
+    "Public university": {
+      "revision": 1385733778,
+      "next": "State ownership"
+    },
+    "State ownership": {
+      "revision": 1388624008,
+      "next": "Ownership"
+    },
+    "Ownership": {
+      "revision": 1393672677,
+      "next": "Property"
+    },
+    "Plainville, Kansas": {
+      "revision": 1390572384,
+      "next": "Rooks County, Kansas"
+    },
+    "Rooks County, Kansas": {
+      "revision": 1375306996,
+      "next": "U.S. county"
+    },
+    "Manchester Minotaurs": {
+      "revision": 1360343717,
+      "next": "Ice hockey"
+    },
+    "Ice hockey": {
+      "revision": 1393636424,
+      "next": "Ice skates"
+    },
+    "Ice skate": {
+      "revision": 1393801785,
+      "next": "Ice"
+    },
+    "Ice": {
+      "revision": 1393501233,
+      "next": "Water"
+    },
+    "Rate of return on a portfolio": {
+      "revision": 1345296873,
+      "next": "Rate of return"
+    },
+    "Rate of return": {
+      "revision": 1393515697,
+      "next": "Finance"
+    },
+    "Finance": {
+      "revision": 1385759026,
+      "next": "Money"
+    },
+    "Money": {
+      "revision": 1393660038,
+      "next": "Payment"
+    },
+    "Payment": {
+      "revision": 1390917737,
+      "next": "Value (economics)"
+    },
+    "Baýramaly District": {
+      "revision": 1375108427,
+      "next": "Districts of Turkmenistan"
+    },
+    "Districts of Turkmenistan": {
+      "revision": 1391683742,
+      "next": "Regions of Turkmenistan"
+    },
+    "Regions of Turkmenistan": {
+      "revision": 1329756308,
+      "next": "Turkmenistan"
+    },
+    "Turkmenistan": {
+      "revision": 1393606027,
+      "next": "Landlocked country"
+    },
+    "James Cook University": {
+      "revision": 1393104005,
+      "next": "Public university"
+    },
+    "2022–23 Pordenone Calcio season": {
+      "revision": 1388498589,
+      "next": "Football in Italy"
+    },
+    "Football in Italy": {
+      "revision": 1393581902,
+      "next": "Association football"
+    },
+    "Georg Graf von Rittberg": {
+      "revision": 1380307158,
+      "next": "88th Infantry Division (Wehrmacht)"
+    },
+    "88th Infantry Division (Wehrmacht)": {
+      "revision": 1385644782,
+      "next": "Battle of France"
+    },
+    "Battle of France": {
+      "revision": 1394215656,
+      "next": "Nazi Germany"
+    },
+    "Climate of Kolkata": {
+      "revision": 1393302944,
+      "next": "Tropical savanna climate"
+    },
+    "Tropical savanna climate": {
+      "revision": 1377583042,
+      "next": "Tropical climate"
+    },
+    "Tropical climate": {
+      "revision": 1393260965,
+      "next": "Köppen climate classification"
+    },
+    "Köppen climate classification": {
+      "revision": 1394020897,
+      "next": "Precipitation"
+    },
+    "Precipitation": {
+      "revision": 1392991667,
+      "next": "Meteorology"
+    },
+    "Meteorology": {
+      "revision": 1392833576,
+      "next": "Scientific study"
+    },
+    "Southport Hospital": {
+      "revision": 881102628,
+      "next": null
+    },
+    "Phacelia purshii": {
+      "revision": 1390184963,
+      "next": "Annual plant"
+    },
+    "Annual plant": {
+      "revision": 1393217426,
+      "next": "Biological life cycle"
+    },
+    "Biological life cycle": {
+      "revision": 1355507377,
+      "next": "Biology"
+    },
+    "Hartvig Nissen School": {
+      "revision": 1339689348,
+      "next": "Single-sex education"
+    },
+    "Single-sex education": {
+      "revision": 1390052170,
+      "next": "Private school"
+    },
+    "Hilla Nachshon": {
+      "revision": 1378669826,
+      "next": "Kiryat Bialik"
+    },
+    "Kiryat Bialik": {
+      "revision": 1392245883,
+      "next": "Haifa District"
+    },
+    "Haifa District": {
+      "revision": 1393812468,
+      "next": "Haifa"
+    },
+    "Haifa": {
+      "revision": 1392245623,
+      "next": "List of cities in Israel"
+    },
+    "List of cities in Israel": {
+      "revision": 1373569258,
+      "next": "Israel"
+    },
+    "Israel": {
+      "revision": 1393112817,
+      "next": "Southern Levant"
+    },
+    "Southern Levant": {
+      "revision": 1382951852,
+      "next": "Region"
+    }
+  },
+  "updatedAt": "2026-12-31T15:23:47.757Z"
+}
