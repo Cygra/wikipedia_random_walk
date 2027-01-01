@@ -72,6 +72,7 @@ let nextRequest = 0;
 
 export async function request(params) {
   const query = new URLSearchParams({ format: "json", formatversion: 2, maxlag: 5, ...params });
+  const label = params.page || "Random";
   for (let attempt = 0; ; attempt++) {
     await sleep(Math.max(0, nextRequest - Date.now()));
     nextRequest = Date.now() + 1000;
@@ -85,7 +86,7 @@ export async function request(params) {
       const after = response.headers.get("retry-after");
       if (after) wait = Math.max(wait, (Number(after) * 1000 || Date.parse(after) - Date.now()) || 0);
       if (!response.ok) {
-        retry = response.status === 429 || response.status >= 500;
+        retry = response.status === 408 || response.status === 429 || response.status >= 500;
         await response.body?.cancel();
         throw new Error(`HTTP ${response.status}`);
       }
@@ -94,12 +95,16 @@ export async function request(params) {
         retry = ["maxlag", "ratelimited", "readonly"].includes(data.error.code);
         throw new Error(`${data.error.code} — ${data.error.info}`);
       }
+      if (attempt) console.info(`${label} — request succeeded on attempt ${attempt + 1}`);
       return data;
     } catch (error) {
       if (!retry) throw error;
       nextRequest = Date.now() + wait;
-      if (attempt >= 3) throw error;
-      console.warn(`${params.page || "Random"} — ${error.message}, retrying in ${wait / 1000}s`);
+      // Node's fetch often puts the actual transport failure in the cause.
+      const cause = error.cause?.code || error.cause?.message;
+      const reason = cause ? `${error.message} (${cause})` : error.message;
+      if (attempt >= 3) throw new Error(`${reason} after ${attempt + 1} attempts`, { cause: error });
+      console.warn(`${label} — ${reason}, retrying in ${wait / 1000}s`);
     }
   }
 }

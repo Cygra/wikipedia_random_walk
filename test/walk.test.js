@@ -89,3 +89,25 @@ test("an unavailable response never gets recorded as a dead end", async () => {
   }));
   assert.equal(page.next, null);
 });
+
+test("a failed fetch retries the same article and reports recovery", async t => {
+  const warnings = t.mock.method(console, "warn", () => {});
+  const notices = t.mock.method(console, "info", () => {});
+  const requests = [];
+  t.mock.method(globalThis, "fetch", async url => {
+    requests.push(url);
+    if (requests.length === 1) {
+      throw new TypeError("fetch failed", { cause: { code: "ECONNRESET" } });
+    }
+    return Response.json({
+      parse: { title: "Stage name", revid: 42, text: body(`<p>${link("Pseudonym")}</p>`) },
+    });
+  });
+
+  const page = await readPage("Stage name");
+  assert.deepEqual(page, { title: "Stage name", revision: 42, next: "Pseudonym" });
+  assert.equal(requests.length, 2);
+  assert.equal(requests[0], requests[1]);
+  assert.match(warnings.mock.calls[0].arguments[0], /Stage name.*ECONNRESET/);
+  assert.match(notices.mock.calls[0].arguments[0], /Stage name.*succeeded on attempt 2/);
+});

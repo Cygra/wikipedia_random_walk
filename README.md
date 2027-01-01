@@ -18,16 +18,16 @@ The evidence supports a tendency that depends on the edition, date and link rule
 
 ## What this crawl found
 
-On December 31, 2026, the crawler recorded **550 distinct articles** across 100 random walks and 10 handpicked examples. The random walks took 1,515 clicks in total, including the clicks that closed cycles. The longest took 28 clicks.
+From December 31, 2026, to January 1, 2027, the crawler recorded **1,651 distinct articles** across 442 random walks and 10 handpicked examples. The random walks took 6,713 clicks in total, including the clicks that closed cycles. The longest took 31 clicks.
 
-Of the **100 random starts**, **48** visited **Philosophy**, **0** visited **Latin**, and **52** visited neither. Here is where those 100 walks ended.
+Of the **442 random walks**, **195** visited **Philosophy** and **247** visited neither target. None reached **Latin**. The most common ending was the Existence ↔ Reality cycle. It drew in 398 walks, 203 of which bypassed Philosophy.
 
 | Stopping condition | Walks |
 | --- | ---: |
-| Existence ↔ Reality, after visiting Philosophy | 48 |
-| Existence ↔ Reality, without visiting Philosophy | 41 |
-| Another cycle | 4 |
-| No qualifying paragraph link | 7 |
+| Existence ↔ Reality, after visiting Philosophy | 195 |
+| Existence ↔ Reality, without visiting Philosophy | 203 |
+| Another cycle | 17 |
+| No qualifying paragraph link | 27 |
 | Click limit or unfinished request | 0 |
 
 The 10 examples are excluded from these counts. The [Latin literature walk](https://cygra.github.io/wikipedia_random_walk/#Latin%20literature) reaches Latin on the first click and Philosophy on the seventh.
